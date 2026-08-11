@@ -150,8 +150,5 @@ MIT — see [LICENSE](LICENSE). Bundles `PiicoDev_Unified.py` from
 
 ---
 
-### Release
-
-Author: **Asad Asaduzzaman** · Repo: **github.com/asadiceiu/PiicoDev_ZOE-M8Q** ·
-Version **1.1.0** (`__version__` in the driver + `package.json`) — see
-[`CHANGELOG.md`](CHANGELOG.md). To publish: push to GitHub and tag `v1.1.0`.
+Author: **Asad Asaduzzaman** · Version **1.1.0** — see [`CHANGELOG.md`](CHANGELOG.md)
+and [releases](https://github.com/asadiceiu/PiicoDev_ZOE-M8Q/releases).
